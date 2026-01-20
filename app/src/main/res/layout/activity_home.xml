@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:openDrawer="start">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            layout="@layout/layoutcontent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="320dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="@color/colorgrey1"
+        android:orientation="vertical"
+        >
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <include layout="@layout/navi_hader" />
+
+                <LinearLayout
+                    android:id="@+id/subcription"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_calender" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="3dp"
+                        android:text="@string/my_subscriptions"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_wallet"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_wallet" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/my_wallet"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/m_order"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_order" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/my_order"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_delivery_location" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/delivery_address"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_refer"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_refer_earn" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/refer_amp_earn"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_share"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_share_with" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/share_with_friends"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_support"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_support" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/support"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_about"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_about_us" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/about_us"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_privacy"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/menu"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_privacy" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/privacy_amp_policy"
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/m_logout"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_margin="5dp"
+                    android:background="#FFF0EE"
+                    android:gravity="center|start"
+                    android:onClick="ClickNavigation"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/ic_menu_logout" />
+                    <View
+                        android:layout_width="8dp"
+                        android:layout_height="1dp"/>
+                    <TextView
+                        android:id="@+id/txt_login"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="3dp"
+                        android:text="@string/sign_out"
+                        android:textColor="#FE7058"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp" />
+
+
+            </LinearLayout>
+
+        </ScrollView>
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>
+
+

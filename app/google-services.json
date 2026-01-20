@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217934535020",
+    "project_id": "sasyamrita",
+    "storage_bucket": "sasyamrita.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217934535020:android:9c90a6901c9592f91e7b49",
+        "android_client_info": {
+          "package_name": "net.manish.sasyamrita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9bn3OcO9jFId8PbHkRW2ZXP25Z7aC1q0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

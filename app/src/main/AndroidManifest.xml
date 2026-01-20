@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DailyMilk.NoActionBar"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".ui.NotificationActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.PrivacyActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.AboutActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SupportActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ReferlActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.OrderDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SubOrderDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.MySubcriptionListActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.MyOrderListActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.SearchActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CollectionProductActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.WalletActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.AddressActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CartActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CreateSubscriptionActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ProductListActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.DiscountActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CollectonActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.FreshStockActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CategoryActivity"
+            android:exported="true" />
+        <activity
+            android:name=".locationpick.LocationGetActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.HomeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.VerifyPhoneActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CityActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CompleOrderActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.CoupunActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ForgotActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.ChanegPasswordActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.RazerpayActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.PaypalActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.PaytmActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.StripPaymentActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.WallateHistryActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.IntroActivity"
+            android:exported="true" />
+        <activity
+            android:name="com.razorpay.CheckoutActivity"
+            android:exported="true" />
+
+        <receiver
+            android:name="com.razorpay.RzpTokenReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="rzp.device_token.share" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:name=".ui.FirstActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/api_key" />
+    </application>
+
+</manifest>
