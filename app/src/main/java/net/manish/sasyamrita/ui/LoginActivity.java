@@ -278,6 +278,7 @@ public class LoginActivity extends RootActivity implements GetResult.MyListener 
                 }
             }else if(callNo.equalsIgnoreCase("3")){
                 Gson gson = new Gson();
+                System.out.println("I AM INSIDE RESPONSE : " + result.toString());
                 ResponseMessge response = gson.fromJson(result.toString(), ResponseMessge.class);
                 if (response.getResult().equals("true")) {
                     if (response.getOtpAuth().equalsIgnoreCase("No")) {

@@ -9,7 +9,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 public class APIClient {
     static Retrofit retrofit = null;
 
-    public static String baseUrl = "https://dailymilk.cscodetech.com/";
+    public static String baseUrl = "https://blog.manishtalreja.com/";
     public static final String APPEND_URL = "/uapi/";
     public static UserService getInterface() {
         HttpLoggingInterceptor interceptor = new HttpLoggingInterceptor();

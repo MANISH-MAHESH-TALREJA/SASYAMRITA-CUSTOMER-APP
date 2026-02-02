@@ -41,6 +41,7 @@ public class RazerpayActivity extends AppCompatActivity implements PaymentResult
         final Activity activity = this;
         final Checkout co = new Checkout();
         co.setKeyID(paymentItem.getmAttributes());
+        //co.setImage(R.drawable.logo);
         try {
             JSONObject options = new JSONObject();
             options.put("name", getResources().getString(R.string.app_name));

@@ -93,12 +93,12 @@ public class HomeActivity extends RootActivity implements View.OnClickListener, 
         if (sessionManager.getBooleanData(login)) {
             findViewById(R.id.txt_username).setOnClickListener(v -> {});
             ((TextView) findViewById(R.id.txt_username)).setText("" + user.getFname());
-            ((TextView) findViewById(R.id.txt_title)).setText(getString(R.string.welcom) + user.getFname());
+            ((TextView) findViewById(R.id.txt_title)).setText(getString(R.string.welcom) + " " + user.getFname());
             ((TextView) findViewById(R.id.txt_login)).setText(getResources().getString(R.string.sign_out));
         } else {
             findViewById(R.id.txt_username).setOnClickListener(v -> {});
-            ((TextView) findViewById(R.id.txt_username)).setText("cscodetech");
-            ((TextView) findViewById(R.id.txt_title)).setText("Welcome cscodetech");
+            ((TextView) findViewById(R.id.txt_username)).setText("Sasyamrita");
+            ((TextView) findViewById(R.id.txt_title)).setText("Welcome Sasyamrita");
             ((TextView) findViewById(R.id.txt_login)).setText(getResources().getString(R.string.login));
         }
 

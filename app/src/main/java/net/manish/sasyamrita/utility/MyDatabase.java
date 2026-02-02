@@ -14,7 +14,7 @@ import java.util.List;
 
 
 public class MyDatabase extends SQLiteOpenHelper {
-    public static final String DATABASE_NAME = "cscodetect.db";
+    public static final String DATABASE_NAME = "sasyamrita.db";
     public static final String TABLE_NAME = "items";
     public static final String TABLE_NAMES = "subscribitems";
     public static final String ICOL_1 = "ID";
